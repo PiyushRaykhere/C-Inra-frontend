@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from "react-icons/fa";
-import logo from '@/assets/CAREER INFRA LOGO PNG (WHITE).png';
+import logo from '@/assets/CAREER_INFRA_LOGO_PNG_(WHITE).png';
 
 
 const Footer = () => {
